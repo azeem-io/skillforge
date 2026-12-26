@@ -50,4 +50,3 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 skillforge-work-split.md
-config.bat
