@@ -57,4 +57,3 @@ skillforge-work-split.md
 # next dev writes these into frontend/ on every run
 AGENTS.md
 frontend/CLAUDE.md
-config.bat
